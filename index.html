@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" , lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta property="og:image" content="https://yourwebsite.com/transparent-pixel.png" />
+    <meta property="og:title" content="Selamat Hari Raya Aidilfitri" />
+    <meta property="og:description" content="Mohon maaf zahir dan batin" />
+    
+    <title>Kosong-kosong</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Selamat Hari Raya Aidilfitri</title>
+</head>
+<body>
+    
+    <div class="decoration" style="top: 10%; left: 10%;"><div class="ketupat"></div></div>
+    <div class="decoration" style="bottom: 10%; right: 10%;"><div class="ketupat"></div></div>
+    <div class="decoration" style="top: 20%; right: 20%; width: 50px; height: 50px; background: var(--gold); border-radius: 50%;"></div>
+
+    <div class="container">
+        
+        <div id="page1" class="page active">
+            <div style="font-size: 4rem; margin-bottom: 20px;">🌙✨</div>
+            <h1>Selamat Hari Raya Aidilfitri</h1>
+            <p>Mohon maaf zahir dan batin</p>
+            <button class="btn" onclick="goToPage(2)">Next</button>
+        </div>
+
+        <div id="page2" class="page">
+            <h2>Nak duit raya tak?</h2>
+            <div class="choice-container">
+               
+                <button id="btn-taknak" class="choice-btn" ontouchstart="handleChoice('taknak')" onclick="handleChoice('taknak')">Taknak</button>
+                
+                <button id="btn-nak" class="choice-btn" onclick="handleChoice('nak')">Nak</button>
+
+            </div>
+            <p> </p>
+            <p>hint : ce tekan butang taknak</p>
+        </div>
+
+        <div id="page3" class="page">
+            <h2>Dah besar pun nak duit raya eh</h2>
+            <p>takdelah gurau jer...scan qr ni</p>
+            
+            <p>
+            <div class="envelope">
+                <div class="qr-frame">
+                    <img src="moneypacket.jpeg" alt="QR Code">
+                </div>
+            </div>
+            </p>
+            <button class="btn" onclick="goToPage(4)">Next</button>
+        </div>
+
+        <div id="page4" class="page">
+            <h2>Ada nak cakap apa apa ke?</h2>
+            
+            <div class="input-group">
+                <label> Mesej</label>
+                <textarea id="waMessage" rows="3" placeholder="Tulis kat sini..."></textarea>
+            </div>
+
+            <button class="btn wa-btn" onclick="sendWhatsapp()">
+                 📱Send to WhatsApp
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
